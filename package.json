@@ -1,0 +1,33 @@
+{
+  "type": "module",
+  "name": "@devmaggioni/package-name",
+  "version": "1.0.0",
+  "description": "this is a example",
+  "main": "dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "start": "node dist/index",
+    "dev": "tsx --watch src/index.ts",
+    "build": "tsc",
+    "example": "nodemon"
+  },
+  "keywords": [],
+  "author": "Gabriel Maggioni",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devmaggioni/example.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "nodemon": "^3.1.10",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.2"
+  }
+}
